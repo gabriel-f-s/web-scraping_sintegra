@@ -1,0 +1,1195 @@
+{
+  "cpf": "15861804877",
+  "sucesso": true,
+  "inscricoes": [
+    {
+      "ie": "11661970036",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970036",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA NOSSA SENHORA APARECIDA",
+        "endereco": {
+          "logradouro": "RODOVIA MG223 APOS PIRACAIBA + 01 KM A DIR",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38449999",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "14/05/2009",
+        "atividadeEconomicaPrincipal": "121101",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970117",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970117",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SAO FELIX E MAXIMOS",
+        "endereco": {
+          "logradouro": "FAZENDA SAO FELIX E MAXIMOS",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38500000",
+          "municipio": "3143104 - Monte Carmelo",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "14/05/2009",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970524",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970524",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SAO FELIX",
+        "endereco": {
+          "logradouro": "FAZENDA SAO FELIX",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38525000",
+          "municipio": "3124807 - Estrela do Sul",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "24/09/2009",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970451",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970451",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SANTO ANTONIO",
+        "endereco": {
+          "logradouro": "RODOVIA MG 223 NO KM 77 A DIREITA + 2,1 KM A ESQUERDA +700 MTS",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38449999",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "10/09/2009",
+        "atividadeEconomicaPrincipal": "119902",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970290",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970290",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA ESPIRITO SANTO",
+        "endereco": {
+          "logradouro": "RODOVIA BR 365 KM 640 A DIREITA MAIS 03 KM",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38415999",
+          "municipio": "3170206 - Uberlândia",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "11/08/2009",
+        "atividadeEconomicaPrincipal": "115600",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970370",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970370",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SAO JUDAS",
+        "endereco": {
+          "logradouro": "RODOVIA BR 050 KM 55 A ESQUERDA MAIS 30 KM",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38099999",
+          "municipio": "3170107 - Uberaba",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "02/09/2009",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971369",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971369",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA MACACOS, LG.DEN.AROEIRA",
+        "endereco": {
+          "logradouro": "RODOVIA ESTRELA DO SUL A GRUPIARA KM 30 A ESQUERDA",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38525000",
+          "municipio": "3124807 - Estrela do Sul",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "23/09/2014",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971288",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971288",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA NOSSA SENHORA DA ABADIA LG DEN PIQUI",
+        "endereco": {
+          "logradouro": "RODOVIA BR 365  SENTIDO PATROCINIO  10 KM DO POSTO NS DA GUIA",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38490000",
+          "municipio": "3130705 - Indianópolis",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "21/11/2013",
+        "atividadeEconomicaPrincipal": "134200",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970605",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970605",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA NOSSA SENHORA DAS GRACAS",
+        "endereco": {
+          "logradouro": "RODOVIA MG 223 KM 70 A DIREITA + 1,7KM",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38460000",
+          "municipio": "3115003 - Cascalho Rico",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "29/09/2009",
+        "atividadeEconomicaPrincipal": "119999",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970788",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970788",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA CEDROS",
+        "endereco": {
+          "logradouro": "FAZENDA CEDROS",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38500000",
+          "municipio": "3143104 - Monte Carmelo",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "23/10/2009",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971024",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971024",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA RAINHA DA PAZ",
+        "endereco": {
+          "logradouro": "RODOVIA MG 029 KM 15 VIRA A ESQUERDA + 06 KM",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38449999",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "16/05/2012",
+        "atividadeEconomicaPrincipal": "121101",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971105",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971105",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA TAPERINHA",
+        "endereco": {
+          "logradouro": "RODOVIA MG 223 KM 67  DISTRITO DE SANTA LUZIA + 1KM E 800MTS A ESQUERDA",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38460000",
+          "municipio": "3115003 - Cascalho Rico",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "31/07/2013",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970869",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970869",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "CHACARA PARAISO",
+        "endereco": {
+          "logradouro": "RODOVIA ARAGUARI / CATALAO A 05 KM A DIREITA",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38449999",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "18/12/2009",
+        "atividadeEconomicaPrincipal": "121101",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661970940",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661970940",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA PARANAVAÍ",
+        "endereco": {
+          "logradouro": "ACAMPAMENTO ROD.MG-029 KM-17 A ESQUERDA",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38449999",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "19/07/2011",
+        "atividadeEconomicaPrincipal": "115600",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971440",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971440",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SANTA BARBARA",
+        "endereco": {
+          "logradouro": "FAZENDA SANTA BARBARA",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38520000",
+          "municipio": "3156403 - Romaria",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "10/03/2015",
+        "atividadeEconomicaPrincipal": "115600",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971938",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971938",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SÃO FELIX",
+        "endereco": {
+          "logradouro": "FAZENDA SÃO FELIX",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38525000",
+          "municipio": "3124807 - Estrela do Sul",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "11/04/2018",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971857",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971857",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SANTA LUZIA",
+        "endereco": {
+          "logradouro": "RODOVIA MG 223 (ARAGUARI/CASCALHO RICO) KM 67 A DIREITA + 1 KM",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38460000",
+          "municipio": "3115003 - Cascalho Rico",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "21/07/2017",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971512",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971512",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA CACHOEIRA",
+        "endereco": {
+          "logradouro": "FAZENDA CACHOEIRA",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38760000",
+          "municipio": "3166808 - Serra do Salitre",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "22/02/2016",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971695",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971695",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA NOSSA SENHORA APARECIDA",
+        "endereco": {
+          "logradouro": "RODOVIA BR 365 KM 579",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38490000",
+          "municipio": "3130705 - Indianópolis",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "29/07/2016",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661971776",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661971776",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "CHACARA SAO JUDAS TADEU",
+        "endereco": {
+          "logradouro": "RODOVIA ARAGUARI/INDIANOPOLIS",
+          "numero": null,
+          "complemento": "",
+          "bairro": "TREVO",
+          "cep": "38449999",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "27/06/2017",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972012",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972012",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SANTA BARBARA",
+        "endereco": {
+          "logradouro": "OUTROS SENTIDO CORREGO DA MOITINHA",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38760000",
+          "municipio": "3166808 - Serra do Salitre",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "28/05/2019",
+        "atividadeEconomicaPrincipal": "121101",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972195",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972195",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA NOVA ESPERANCA",
+        "endereco": {
+          "logradouro": "RODOVIA BR 050 KM 45 A DIREITA",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38099999",
+          "municipio": "3170107 - Uberaba",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "18/07/2019",
+        "atividadeEconomicaPrincipal": "119903",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972276",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972276",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA VALE VERDE OU VARGINHA",
+        "endereco": {
+          "logradouro": "RODOVIA ANDRADAS/POCOS DE CALDAS KM 16",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "37795000",
+          "municipio": "3102605 - Andradas",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "11/10/2019",
+        "atividadeEconomicaPrincipal": "121101",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972357",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972357",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA MONTE CARMELO",
+        "endereco": {
+          "logradouro": "FAZENDA MONTE CARMELO",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38525000",
+          "municipio": "3124807 - Estrela do Sul",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "05/11/2019",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972438",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972438",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SANTA MARIA",
+        "endereco": {
+          "logradouro": "OUTROS BARRA GRANDE",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38480000",
+          "municipio": "3169604 - Tupaciguara",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "07/04/2020",
+        "atividadeEconomicaPrincipal": "111302",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972500",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972500",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA CANADA",
+        "endereco": {
+          "logradouro": "AREA RURAL",
+          "numero": null,
+          "complemento": "",
+          "bairro": "AREA RURAL DE UBERLANDIA",
+          "cep": "38415899",
+          "municipio": "3170206 - Uberlândia",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "09/06/2020",
+        "atividadeEconomicaPrincipal": "119903",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972683",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972683",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA MACACOS LUG. BAMBU",
+        "endereco": {
+          "logradouro": "RODOVIA GRUPIARA / DOURADOQUARA KM 15",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38470000",
+          "municipio": "3127909 - Grupiara",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "16/10/2020",
+        "atividadeEconomicaPrincipal": "121101",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972764",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972764",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA CEDROS DENOMINADA SAO FELIX",
+        "endereco": {
+          "logradouro": "FAZENDA SAO FELIX",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "FAZENDA CEDROS",
+          "cep": "38500000",
+          "municipio": "3143104 - Monte Carmelo",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "29/10/2020",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972845",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972845",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SAO MATEUS E FURNAS",
+        "endereco": {
+          "logradouro": "RODOVIA MG 010 KM 12 A DIREITA",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38490000",
+          "municipio": "3130705 - Indianópolis",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "05/02/2021",
+        "atividadeEconomicaPrincipal": "115600",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661972926",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661972926",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA BURITI, BOA ESPERANCA, OLHOS D'AGUA E OLHOS D'AGUA I",
+        "endereco": {
+          "logradouro": "AREA RURAL",
+          "numero": null,
+          "complemento": "",
+          "bairro": "AREA RURAL DE UBERABA",
+          "cep": "38099899",
+          "municipio": "3170107 - Uberaba",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "10/02/2021",
+        "atividadeEconomicaPrincipal": "115600",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973000",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973000",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA FLORESTA",
+        "endereco": {
+          "logradouro": "RODOVIA BR 452 KM 10",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38480000",
+          "municipio": "3169604 - Tupaciguara",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "12/02/2021",
+        "atividadeEconomicaPrincipal": "111302",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973183",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973183",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA FRANCELINA",
+        "endereco": {
+          "logradouro": "RODOVIA ARAGUARI A INDIANOPOLIS KM 7",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38449999",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "29/03/2021",
+        "atividadeEconomicaPrincipal": "115600",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973264",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973264",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SÃO FELIX LUGAR CORREGO DO ESTREITO E TAPERA DO SUL",
+        "endereco": {
+          "logradouro": "FAZENDA SÃO FELIX LUGAR CORREGO ESTREITO",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38525000",
+          "municipio": "3124807 - Estrela do Sul",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "13/04/2021",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973345",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973345",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZ. SÃO FELIX LUGAR CORREGO DO ESTREITO E TAPERA",
+        "endereco": {
+          "logradouro": "FAZENDA ZONA RURAL",
+          "numero": null,
+          "complemento": "",
+          "bairro": "FAZENDA SÃO FELIX",
+          "cep": "38525000",
+          "municipio": "3124807 - Estrela do Sul",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "14/04/2021",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973426",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973426",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA ESTIVA",
+        "endereco": {
+          "logradouro": "ACAMPAMENTO FAZ ESTIVA 99999 FZ",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38460000",
+          "municipio": "3115003 - Cascalho Rico",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "20/04/2021",
+        "atividadeEconomicaPrincipal": "115600",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973590",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973590",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SANTA CRUZ E PINDAITUBA",
+        "endereco": {
+          "logradouro": "RODOVIA MG 029 KM 28 A ESQUERDA",
+          "numero": null,
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38449999",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "20/07/2021",
+        "atividadeEconomicaPrincipal": "115600",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973671",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973671",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA ARARAS",
+        "endereco": {
+          "logradouro": "RODOVIA MONTE CARMELO",
+          "numero": "SEM NUMERO",
+          "complemento": "",
+          "bairro": "ZONA RURAL",
+          "cep": "38500000",
+          "municipio": "3143104 - Monte Carmelo",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "26/08/2022",
+        "atividadeEconomicaPrincipal": "121101",
+        "situacao": "Não Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973752",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973752",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA POSSES E FURADOS",
+        "endereco": {
+          "logradouro": "OUTROS 35 KM ROD M CARMELO MATA PRETA",
+          "numero": null,
+          "complemento": "",
+          "bairro": "RURAL",
+          "cep": "38500000",
+          "municipio": "3143104 - Monte Carmelo",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "25/08/2023",
+        "atividadeEconomicaPrincipal": "119909",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973833",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973833",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA PARAISO",
+        "endereco": {
+          "logradouro": "AREA RURAL",
+          "numero": null,
+          "complemento": "",
+          "bairro": "AREA RURAL DE UBERLANDIA",
+          "cep": "38438899",
+          "municipio": "3170206 - Uberlândia",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "01/04/2024",
+        "atividadeEconomicaPrincipal": "111399",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661973914",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661973914",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA JORDAO",
+        "endereco": {
+          "logradouro": "AREA RURAL",
+          "numero": null,
+          "complemento": "",
+          "bairro": "AREA RURAL DE ARAGUARI",
+          "cep": "38449899",
+          "municipio": "3103504 - Araguari",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "18/04/2024",
+        "atividadeEconomicaPrincipal": "151201",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    },
+    {
+      "ie": "11661974090",
+      "dados": {
+        "cpf": "158.618.048-77",
+        "cnpj": null,
+        "inscricaoEstual": "11661974090",
+        "razaoSocial": "EDSON ANTONIO TREBESCHI",
+        "nomeFantasia": "FAZENDA SAO PAULO",
+        "endereco": {
+          "logradouro": "AREA RURAL",
+          "numero": null,
+          "complemento": "BR 365 KM 641",
+          "bairro": "AREA RURAL DE UBERLANDIA",
+          "cep": "38438899",
+          "municipio": "3170206 - Uberlândia",
+          "uf": "MG",
+          "telefone": null,
+          "email": null
+        },
+        "dataInclusao": "12/12/2024",
+        "atividadeEconomicaPrincipal": "151201",
+        "situacao": "Habilitado",
+        "regime": "Normal",
+        "unidadeAtendimento": null,
+        "unidadeFiscalizacao": null,
+        "atividadeSecundaria": null,
+        "observacoes": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,899 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <title>gov.br - Acesse sua conta</title>
+  <meta property="creator.productor" content="http://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/2981">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+
+  <link rel="icon" href="/assets/govbr/img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/assets/govbr/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="/assets/govbr/fonts/rawline/rawline.css">
+  <link rel="stylesheet" href="/assets/govbr/css/govbr-highcontrast.css">
+  <link rel="stylesheet" href="/assets/govbr/css/govbr-templates.css?v=15">
+  <link rel="stylesheet" href="/assets/govbr/css/govbr-modal.css?v=9">
+  <link rel="stylesheet" href="/assets/govbr/css/govbr-eula.css?v=4">
+  <script src="/assets/govbr/js/contrast.class.js"></script>
+  <script src="/assets/govbr/js/modal.js"></script>
+</head>
+
+<body>
+    <a tabindex="0" href="#conteudo" class="sr-only sr-only-focusable" aria-label="Pular para o conte√É¬∫do principal. Navegue sempre com a tecla TAB">Pular para o conte√É¬∫do principal</a>
+
+    <header>
+        <a href="https://www.gov.br"><img src="/assets/govbr/img/govbr.png" alt="Logomarca GovBR" /></a>
+        <div id="acessibilidade">
+            <span>
+                <a href="#" onClick="contrastScript().toggleContrast(event)"><i class="fas fa-adjust"></i><span>Alto Contraste</span></a>
+            </span>
+            <span>
+                <a href="//www.vlibras.gov.br" target="_BLANK"><i class="fas fa-deaf"></i><span>VLibras</span></a>
+            </span>
+        </div>
+        
+    </header>
+<div class="container">
+	<aside id="aside-signin">
+		<img id="identidade-govbr" src="assets/govbr/img/conta_govbr_v2.jpg" alt="Logomarca GovBR" />
+	</aside>
+	<main id="main-signin">
+	<form method="post" id="loginData" action="https://sso.acesso.gov.br/login?client_id=p-dfe-portal.svrs.rs.gov.br&amp;authorization_id=199ece82db2" autocomplete="off" novalidate>
+		<div class="card" id="login-cpf">
+			<h3>Identifique-se no gov.br com:</h3>
+			<div class="item-login-signup-ways" onclick="accordion('accordion-panel-id')">
+					<a tabindex="3">
+						<img src="assets/govbr/img/icons/id-card-solid.png">
+						N√∫mero do CPF
+					</a>
+				</div>
+				<div class="accordion-panel" id="accordion-panel-id">
+					<p>Digite seu CPF para <strong>criar</strong> ou <strong>acessar</strong> sua conta gov.br</p>
+					<label for="cpf">CPF</label>
+					<input id="accountId" name="accountId" autocomplete="new-password" tabindex="1" type="tel" inputmode="numeric" value="" placeholder="Digite seu CPF" aria-invalid="false">
+					<div class="br-message warning">
+							<div class="icon">
+								<i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
+							</div>
+							<p>
+								CPF deve ser informado. (ERL0000300)</p>
+						</div>
+					<div class="button-panel" id="login-button-panel">
+						<button id="enter-account-id" type="submit" name="operation" value="enter-account-id" class="button-continuar" tabindex="2">Continuar</button>
+            			<script>
+	  							document.getElementById("enter-account-id").addEventListener("click", event=>onSubmit(event));
+	  						</script>
+            			</div>
+				</div>
+				<label id="title-outras-op">Outras op√ß√µes de identifica√ß√£o:</label>
+				<hr id="hr-outras-op" style="margin: 0 0 0">
+	
+	           
+	            <div class="item-login-signup-ways" onclick="showModal('modal-bancos-credenciados')" >
+						<button type="button" tabindex="5" class="button-href-mimic2" style="color:#008C32" onclick="showModal('modal-bancos-credenciados')" >
+							<img src="assets/govbr/img/icons/InternetBanking-green.png" />
+							Login com seu banco
+							<span style="font-size: 7px; background-color: #008C32; color: white; padding: 3px; top: -3px; position: relative; margin-left: 8px;">SUA CONTA SER√Å PRATA</span>
+						</button>
+					</div>
+					<div class="modal-bancos-credenciados">
+						<div class="modal-content">
+							<h3>Bancos Credenciados</h3>
+							<p><b>Crie</b> ou <b>aumente o n√≠vel</b> da sua conta para <b>PRATA</b>, fazendo login com seu banco.</p>
+							<div id="providers-list" class="modal-providers-list">
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-banco-do-brasil"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/bb_logo.png"/>
+											Banco do Brasil</button>				
+										<script>
+											document.getElementById("login-external-authentication-banco-do-brasil").addEventListener("click", event => { 
+												setProviderId("banco-do-brasil");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-itau"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/itau_logo.png"/>
+											Ita√∫</button>				
+										<script>
+											document.getElementById("login-external-authentication-itau").addEventListener("click", event => { 
+												setProviderId("itau");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-caixa-economica"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/cef_logo.png"/>
+											Caixa Econ√¥mica</button>				
+										<script>
+											document.getElementById("login-external-authentication-caixa-economica").addEventListener("click", event => { 
+												setProviderId("caixa-economica");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-bradesco"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/bradesco_logo.png"/>
+											Bradesco</button>				
+										<script>
+											document.getElementById("login-external-authentication-bradesco").addEventListener("click", event => { 
+												setProviderId("bradesco");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-santander"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/santander_logo.png"/>
+											Santander</button>				
+										<script>
+											document.getElementById("login-external-authentication-santander").addEventListener("click", event => { 
+												setProviderId("santander");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-picpay"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/picpay.png"/>
+											PicPay/Original</button>				
+										<script>
+											document.getElementById("login-external-authentication-picpay").addEventListener("click", event => { 
+												setProviderId("picpay");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-nubank"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/nubank_logo.png"/>
+											Nubank</button>				
+										<script>
+											document.getElementById("login-external-authentication-nubank").addEventListener("click", event => { 
+												setProviderId("nubank");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-sicoob"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/sicoob_logo.png"/>
+											Sicoob</button>				
+										<script>
+											document.getElementById("login-external-authentication-sicoob").addEventListener("click", event => { 
+												setProviderId("sicoob");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-sicredi"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/sicredi_logo.png"/>
+											Sicredi</button>				
+										<script>
+											document.getElementById("login-external-authentication-sicredi").addEventListener("click", event => { 
+												setProviderId("sicredi");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-banrisul"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/banrisul_logo.png"/>
+											Banrisul</button>				
+										<script>
+											document.getElementById("login-external-authentication-banrisul").addEventListener("click", event => { 
+												setProviderId("banrisul");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-agibank"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/agibank_logo.png"/>
+											Agibank</button>				
+										<script>
+											document.getElementById("login-external-authentication-agibank").addEventListener("click", event => { 
+												setProviderId("agibank");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-banco-de-brasilia"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/brb_logo.png"/>
+											Banco de Bras√≠lia</button>				
+										<script>
+											document.getElementById("login-external-authentication-banco-de-brasilia").addEventListener("click", event => { 
+												setProviderId("banco-de-brasilia");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-mercantil"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/mercantil_logo.png"/>
+											Banco Mercantil</button>				
+										<script>
+											document.getElementById("login-external-authentication-mercantil").addEventListener("click", event => { 
+												setProviderId("mercantil");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-btgpactual"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/btgpactual_logo.png"/>
+											BTG Pactual</button>				
+										<script>
+											document.getElementById("login-external-authentication-btgpactual").addEventListener("click", event => { 
+												setProviderId("btgpactual");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-inter"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/inter.png"/>
+											Banco Inter</button>				
+										<script>
+											document.getElementById("login-external-authentication-inter").addEventListener("click", event => { 
+												setProviderId("inter");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-c6bank"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/c6-bank.png"/>
+											C6 Bank</button>				
+										<script>
+											document.getElementById("login-external-authentication-c6bank").addEventListener("click", event => { 
+												setProviderId("c6bank");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								<div class="item-login-signup-ways">
+										<button id="login-external-authentication-bancobmg"
+											type="submit"
+											name="operation" value="login-external-authentication"
+											class="button-href-mimic2" 
+											tabindex="3">
+											<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/bmg.png"/>
+											Banco Bmg</button>				
+										<script>
+											document.getElementById("login-external-authentication-bancobmg").addEventListener("click", event => { 
+												setProviderId("bancobmg");
+												
+												return onSubmit(event);
+												
+											});
+										</script>
+									</div>
+								</div>
+							<hr>
+							<div class="button-panel" id="modal-bancos-credenciados-button-panel">
+								<button class="button-cancel" type="button" id="btn-close-modal-bancos-credenciados" onclick="closeModal('modal-bancos-credenciados')">Cancelar</button>
+							</div>
+						</div>
+					</div>
+				<div class="item-login-signup-ways" onclick="showQrCode('d10a0c37-79d6-4b2a-b027-eec621ea58fc');">
+						<a tabindex="5" href="#">
+						    <img src="assets/govbr/img/icons/qrcode.png" />
+								Login com QR code
+					   		</a>
+					</div>
+				<div class="item-login-signup-ways" id="cert-digital">
+					<button id="login-certificate" type="submit" formaction="https://certificado.sso.acesso.gov.br/login?client_id=p-dfe-portal.svrs.rs.gov.br&authorization_id=199ece82db2" name="operation" value="login-certificate" class="button-href-mimic2" tabindex="4">
+						<img src="assets/govbr/img/icons/CD.png" />
+						Seu certificado digital
+					</button>
+          <script>
+  						document.getElementById("login-certificate").addEventListener("click", event=>onSubmit(event));
+  					</script>
+          </div>
+				<div class="item-login-signup-ways" id="cert-digital-cloud">
+						<button type="button" onclick="showModal('modal-certificado-nuvem')" class="button-href-mimic2" tabindex="5">
+							<img src="assets/govbr/img/icons/CD-Nuvem.png" id="cert-digital-cloud-img" />
+							Seu certificado digital em nuvem
+						</button>
+					</div>
+					<div class="modal-certificado-nuvem">
+						<div class="modal-content">
+							<h3>Provedores de Certificados em Nuvem</h3>
+							<div class="item-login-signup-ways">
+									<button id="login-external-authentication-neoid"
+										type="submit"
+										name="operation" value="login-external-authentication"
+										class="button-href-mimic2" 
+										tabindex="3">
+										<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/serproid_logo.png"/>
+										SerproID</button>
+									<script>
+										document.getElementById("login-external-authentication-neoid").addEventListener("click", event => { 
+											setProviderId("neoid");
+											
+											return onSubmit(event);
+											
+										});
+									</script>
+								</div>
+							<div class="item-login-signup-ways">
+									<button id="login-external-authentication-safeid"
+										type="submit"
+										name="operation" value="login-external-authentication"
+										class="button-href-mimic2" 
+										tabindex="3">
+										<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/safeid_logo.png"/>
+										SafeID</button>
+									<script>
+										document.getElementById("login-external-authentication-safeid").addEventListener("click", event => { 
+											setProviderId("safeid");
+											
+											return onSubmit(event);
+											
+										});
+									</script>
+								</div>
+							<div class="item-login-signup-ways">
+									<button id="login-external-authentication-birdid"
+										type="submit"
+										name="operation" value="login-external-authentication"
+										class="button-href-mimic2" 
+										tabindex="3">
+										<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/birdid_logo.png"/>
+										BirdID</button>
+									<script>
+										document.getElementById("login-external-authentication-birdid").addEventListener("click", event => { 
+											setProviderId("birdid");
+											
+											return onSubmit(event);
+											
+										});
+									</script>
+								</div>
+							<div class="item-login-signup-ways">
+									<button id="login-external-authentication-remoteid"
+										type="submit"
+										name="operation" value="login-external-authentication"
+										class="button-href-mimic2" 
+										tabindex="3">
+										<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/remoteid_logo.png"/>
+										RemoteID</button>
+									<script>
+										document.getElementById("login-external-authentication-remoteid").addEventListener("click", event => { 
+											setProviderId("remoteid");
+											
+											return onSubmit(event);
+											
+										});
+									</script>
+								</div>
+							<div class="item-login-signup-ways">
+									<button id="login-external-authentication-vidaas"
+										type="submit"
+										name="operation" value="login-external-authentication"
+										class="button-href-mimic2" 
+										tabindex="3">
+										<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/vidaas_logo.png"/>
+										Vidaas</button>
+									<script>
+										document.getElementById("login-external-authentication-vidaas").addEventListener("click", event => { 
+											setProviderId("vidaas");
+											
+											return onSubmit(event);
+											
+										});
+									</script>
+								</div>
+							<div class="item-login-signup-ways">
+									<button id="login-external-authentication-dscloud"
+										type="submit"
+										name="operation" value="login-external-authentication"
+										class="button-href-mimic2" 
+										tabindex="3">
+										<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/digitalsign_logo.png"/>
+										DS Cloud</button>
+									<script>
+										document.getElementById("login-external-authentication-dscloud").addEventListener("click", event => { 
+											setProviderId("dscloud");
+											
+											return onSubmit(event);
+											
+										});
+									</script>
+								</div>
+							<div class="item-login-signup-ways">
+									<button id="login-external-authentication-syngular"
+										type="submit"
+										name="operation" value="login-external-authentication"
+										class="button-href-mimic2" 
+										tabindex="3">
+										<img src="https://sso.acesso.gov.br/assets/govbr/img/icons/syngular_logo.png"/>
+										Syngular</button>
+									<script>
+										document.getElementById("login-external-authentication-syngular").addEventListener("click", event => { 
+											setProviderId("syngular");
+											
+											return onSubmit(event);
+											
+										});
+									</script>
+								</div>
+							<hr>
+							<div class="button-panel" id="modal-bancos-credenciados-button-panel">
+								<button class="button-cancel" type="button" id="btn-close-modal-certificado-nuvem" onclick="closeModal('modal-certificado-nuvem')">Cancelar</button>
+							</div>
+						</div>
+					</div>
+				<div class="entenda-id-govbr" id="entenda-id-govbr">
+				<span>
+					<a tabindex="6" href="https://www.gov.br/governodigital/pt-br/conta-gov-br/ajuda-da-conta-gov.br" id="entenda-id-govbr-a">
+							<img src="assets/govbr/fontawesome/webfonts/circle-question-solid.svg" style="margin: 0px 13px -2px 0px; height: 1em;"/>
+							Est&aacute; com d&uacute;vidas e precisa de ajuda?
+						</a>
+					<a tabindex="6" href="https://cadastro.acesso.gov.br/termo-de-uso" style="display: block;" target="_blank" id="termo-de-uso">Termo de Uso e Aviso de Privacidade</a>
+				</span>
+			</div>
+		</div>
+			
+        <input type="hidden" name="_csrf" value="d10a0c37-79d6-4b2a-b027-eec621ea58fc" />
+       	<input id="operation-field" type="hidden"/> 
+		<input id="provider-id-field" type="hidden"/>
+		<input id="flow-token-field" type="hidden"/> 
+		<script>
+			function setProviderId(providerId) {
+				const input = document.getElementById("provider-id-field");
+				input.name = "provider-id";
+				input.value = providerId;
+			}
+		</script>
+		<div id="hcaptcha"></div>
+			<script>
+				function onLoadHcaptcha() {
+					console.log('hCaptcha is ready.');
+					window.hcaptchaWidgetId = hcaptcha.render(
+						'hcaptcha', { 
+							sitekey: "93b08d40-d46c-400a-ba07-6f91cda815b9", 
+							size: "invisible", 
+							callback: onHcaptchaCallback,
+							"error-callback": e=>onHcaptchaErrorCallback("error"),
+							"expired-callback": e=>onHcaptchaErrorCallback("expired"),
+							"chalexpired-callback": e=>onHcaptchaErrorCallback("challenge expired"),
+							"close-callback": e=>onHcaptchaClose("closed"),
+							hl : 'pt' 
+						}
+					);
+				};
+
+				function onHcaptchaClose(reason) {
+					window.eventTargetSubmitting.classList.remove("loading");
+					delete window.eventTargetSubmitting;
+				}
+
+				function onHcaptchaErrorCallback(reason) {
+					console.log("Hcaptcha Error Reason: ", reason);
+				}
+
+				function onHcaptchaCallback(token) {
+				    document.getElementById("loginData").submit();
+				}
+				
+				function onSubmit(event) {
+					event.preventDefault();
+					if(window.eventTargetSubmitting) {
+						return;
+					}
+					window.eventTargetSubmitting = event.target;
+					
+					event.target.classList.add("loading");
+				    const form = document.getElementById("loginData");
+
+				    if (event?.target?.attributes?.name?.value) {
+						const input = document.getElementById("operation-field");
+						input.setAttribute("name", event?.target?.attributes?.name?.value);
+						input.setAttribute("value", event?.target?.attributes?.value?.value || "");
+					} 
+					if (event?.target?.attributes?.formaction?.value) {
+						form.setAttribute("action", event?.target?.attributes?.formaction?.value);
+					} 
+					
+					hcaptcha.execute(window.hcaptchaWidgetId);
+				}
+			</script>
+			<script src="https://js.hcaptcha.com/1/api.js?onload=onLoadHcaptcha&recaptchacompat=off&render=explicit&hl=pt" async defer></script>
+		</form>
+	</main>
+</div>
+<div class="modal-qrcode">
+		<div class="modal-content" style="text-align: center; justify-content: space-evenly">
+			<h3>Login sem senha com QR code</h3>
+				<p style="text-align: justify; justify-content: space-evenly">Utilize o <strong>aplicativo gov.br</strong> para logar sem senha, usando apenas o leitor de QR code.</p>
+				<div id="qrcode" style="display: inline-block"></div>
+				<p style="text-align: justify; justify-content: space-evenly">
+					Voc√™ pode baixar o aplicativo <strong>gov.br</strong> gratuitamente nas lojas de aplicativos.
+				</p>
+				<p style="text-align: center">
+					<a href="https://play.google.com/store/apps/details?id=br.gov.meugovbr">
+						<img src="assets/govbr/img/disponivel-no-google-play.png" alt="Android" style="width: 125px">
+					</a>
+					<a href="https://apps.apple.com/br/app/meu-gov-br/id1506827551">
+						<img src="assets/govbr/img/disponivel-na-apple-store.png" alt="iOS" style="width: 125px">
+					</a>
+				</p>
+				<div class="button-panel">
+					<button class="button-cancel" type="button" id="btn-close-modal-qrcode" onclick="stopQrCode()">Cancelar</button>
+				</div>
+			<form id="formLoginQrCode" method="post" style="display: none">
+        		<input type="hidden" name="operation" value="qrcode-login" />
+				<input type="hidden" name="token" />
+				<input type="hidden" name="_csrf" value="d10a0c37-79d6-4b2a-b027-eec621ea58fc" />
+			</form>
+		</div>
+	</div>
+
+
+
+
+  <footer>
+  </footer>
+  <script src="assets/vendors/jquery/jquery-2.2.4.min.js"></script>
+  <script src="/assets/govbr/js/scripts.js"></script>
+  <script src="/assets/vendors/jquery/jquery.maskedinput.js"></script>
+</body>
+
+</html><script>
+	focusOnLoad('accountId');
+	var CNAME_GOVBRCOORD = "Govbrcoord";
+	var cookieValueBase64New = "";
+
+    (function () {
+        window.addEventListener("load", function () {
+            cpfMask("accountId");
+			getLocation();
+        });
+    })();
+
+	function getLocation() {
+		if (navigator.geolocation) {
+			navigator.geolocation.getCurrentPosition(showPosition, showError);
+		}
+	}
+	function showError(error) {
+		switch(error.code) {
+			case error.PERMISSION_DENIED:
+			break;
+		}
+	}
+    function showPosition(position) {
+		
+		cookieValueBase64New = "C" + btoa(precisionWithoutRound(position.coords.latitude, 4) + "_" + precisionWithoutRound(position.coords.longitude, 4));
+		
+		var cookieValueBefore = getCookie(CNAME_GOVBRCOORD);
+		var cookieValueBase64Before = cookieValueBefore ? cookieValueBefore.split('_')[0] : "";
+		
+		
+			if (cookieValueBase64New !== cookieValueBase64Before) {
+				setCookie(CNAME_GOVBRCOORD, cookieValueBase64New)
+			} else {
+				setCookie(CNAME_GOVBRCOORD, cookieValueBefore)
+			}
+		
+    }
+	function precisionWithoutRound(num, precision) {
+		return num.toFixed(precision + 1).slice(0, -1);
+	}
+	function setCookie(cname, value) {
+		const expireDate = new Date();
+		expireDate.setTime(expireDate.getTime() + (3652 * 24 * 60 * 60 * 1000));
+		document.cookie = cname + "=" + encodeURIComponent(value) + ";domain=." + window.location.hostname + ";expires=" + expireDate.toUTCString();
+	}
+	function getCookie(cname) {
+		var name = cname + "=";
+		var decodedCookie = decodeURIComponent(document.cookie);
+		var ca = decodedCookie.split(';');
+		for(var i = 0; i <ca.length; i++) {
+		var c = ca[i];
+		while (c.charAt(0) == ' ') {
+			c = c.substring(1);
+		}
+		if (c.indexOf(name) == 0) {
+			return c.substring(name.length, c.length);
+		}
+		}
+		return "";
+	}
+	function deleteCookie(cname) {
+		document.cookie = cname + "=deleted;domain=." + window.location.hostname + ";expires=Thu, 01 Jan 1970 00:00:01 GMT";
+	}
+	function initMap() {      
+		var geocoder  = new google.maps.Geocoder();             // create a geocoder object
+		const latlngFromBase64 = atob(cookieValueBase64New.slice(1));
+		const latlngStr = latlngFromBase64.split("_", 2);
+		const latlng = {
+		lat: parseFloat(latlngStr[0]),
+		lng: parseFloat(latlngStr[1]),
+		};
+		var location  = new google.maps.LatLng(latlng.lat, latlng.lng);    // turn coordinates into an object          
+		geocoder.geocode({'latLng': location}, function (results, status) {
+		if(status == google.maps.GeocoderStatus.OK) {           // if geocode success
+			var city = findResult(results, "locality");
+			var region = findResult(results, "administrative_area_level_2");
+			var state = findResult(results, "administrative_area_level_1");
+			var country = findResult(results, "country");
+
+			var address = (city ? city.long_name + " - " : (region ? region.long_name + " - " : "")) + state.short_name +", "+country.long_name;
+
+			setCookie(CNAME_GOVBRCOORD, cookieValueBase64New + "_" + btoa(address))
+		}
+		});
+		function findResult(results, type) {
+			var indice = 0;
+			for (var j=0; j<results.length; j++){
+				if (results[j].types[0]=='locality'){
+						indice=j;
+						break;
+				}
+			}
+			for (var i=0; i<results[indice].address_components.length; i++){
+				if (results[indice].address_components[i].types[0] == type) {
+						return results[indice].address_components[i];
+					}
+			}
+			return;
+		}
+	}
+
+    function accordion(elem) {
+        var panel = document.getElementById(elem)
+        if (panel.style.maxHeight) {
+            panel.style.maxHeight = null;
+			document.getElementById("title-outras-op").style = "display: block;";
+			document.getElementById("hr-outras-op").style = "display: block;"
+        } else {
+            panel.style.maxHeight = 0;
+			document.getElementById("title-outras-op").style = "display: none;";
+			document.getElementById("hr-outras-op").style = "display: none;"
+        }
+    }
+
+    setTimeout(function () { location.reload(true); }, 29 /* minutes */ * 60 /* seconds */ * 1000 /* millis */);
+</script>
+<script src="/assets/vendors/qrcode/qrcode.min.js"></script>
+<script>
+var loginQrCode = {};
+
+function startQrCode() {
+  loginQrCode.qrcode = new QRCode("qrcode", {
+    text: "",
+    width: 224,
+    height: 224,
+    colorDark: "#000000",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.L
+  });
+  loginQrCode.cancel = false;
+}
+
+function showQrCode(csrfToken) {
+  $.ajax({
+    url: '/login?operation=generate-qrcode',
+    type: "POST",
+    dataType: 'json', 
+    data: JSON.stringify({}),
+    contentType: 'application/json; charset=utf-8',
+    headers: {
+      "X-CSRF-TOKEN": csrfToken
+    },
+    success: function(result) {
+      loginQrCode.verificationUriComplete = result.verificationUriComplete;
+	  loginQrCode.qrcode.makeCode(result.verificationUriComplete);
+
+      loginQrCode.token = result.token;
+      showModal('modal-qrcode');
+      loginQrCode.interval = result.interval || 5
+      loginQrCode.cancel = false;
+      startPollVerifyQrCode(csrfToken);
+    },
+    error: function(xhr, resp, text) {
+      stopQrCode();
+    }
+  });
+}
+
+function callLoginDeepLink(event) {
+  callLink(event, loginQrCode.verificationUriComplete);
+}
+
+
+function startPollVerifyQrCode(csrfToken) {
+  setTimeout(pollVerifyQrCode, loginQrCode.interval * 1000, csrfToken);
+}
+
+function pollVerifyQrCode(csrfToken) {
+  if(typeof loginQrCode.cancel === 'undefined' || loginQrCode.cancel) {
+    return;
+  }
+
+  $.ajax({
+    url: '/login?operation=verify-qrcode-status',
+    type: "POST",
+    dataType: 'json', // data type
+    data: JSON.stringify({
+      "token" : loginQrCode.token	
+    }),
+    contentType: 'application/json; charset=utf-8',
+    headers: {
+      "X-CSRF-TOKEN": csrfToken
+    },
+    success: function(result) {
+      stopQrCode();
+      const form = document.getElementById("loginData");
+      form['flow-token-field'].name = 'token';
+      form['flow-token-field'].value = result.token; 
+      form['operation-field'].name = 'operation';
+      form['operation-field'].value = 'qrcode-login';
+      
+	  	  hcaptcha.execute(window.hcaptchaWidgetId);
+	          
+    },
+    error: function(xhr, resp, text) {
+      const error = xhr.responseJSON.status;
+
+      if(typeof loginQrCode.cancel === 'undefined' || loginQrCode.cancel) {
+        return;
+      }
+      
+      if (error === "AUTHORIZATION_PENDING") {
+        startPollVerifyQrCode(csrfToken);
+        return;
+      }
+
+      if (error === "SLOW_DOWN") {
+        loginQrCode.interval += 5;
+        startPollVerifyQrCode();
+        return;
+      }
+      stopQrCode();
+
+      if(!xhr.responseJSON.token){
+    	  return;
+      }
+      const form = document.getElementById("loginData");
+      form['flow-token-field'].name = 'token';
+      form['flow-token-field'].value = xhr.responseJSON.token; 
+      form['operation-field'].name = 'operation';
+      form['operation-field'].value = 'qrcode-login';
+      
+	  	hcaptcha.execute(window.hcaptchaWidgetId);
+	        
+    }
+  });
+}
+
+function stopQrCode() {
+  loginQrCode.cancel = true;
+  closeModal('modal-qrcode');
+  loginQrCode.qrcode.clear();
+}
+
+startQrCode();
+</script>
+e_rqh      hﬂ]hﬂ]HΩOÜ       ö    O^partitionKey=%28https%2Cacesso.gov.br%29,~1760616266,:https://sso.acesso.gov.br/login?client_id=p-dfe-portal.svrs.rs.gov.br&authorization_id=199ece82db2 peer-ip-address 189.9.168.40 peer-port 443 strongly-framed 1 security-info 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 request-method POST response-head HTTP/1.1 400 Bad Request
+content-type: text/html;charset=UTF-8
+content-language: pt-
+content-security-policy: frame-ancestors 'none'; connect-src 'self' www.google-analytics.com newassets.hcaptcha.com hcaptcha.com serprobots.estaleiro.serpro.gov.br maps.googleapis.com; default-src 'self' https vlibras.gov.br dicionario2.vlibras.gov.br cdp.cloud.unity3d.com config.uca.cloud.unity3d.com traducao2.vlibras.gov.br newassets.hcaptcha.com hcaptcha.com www.google.com www.gstatic.com 'unsafe-inline' 'unsafe-eval' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' ssl.google-analytics.com blob: www.google-analytics.com www.googletagmanager.com newassets.hcaptcha.com hcaptcha.com js.hcaptcha.com www.google.com www.gstatic.com barra.brasil.gov.br vlibras.gov.br serprobots.estaleiro.serpro.gov.br maps.googleapis.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com fonts.gstatic.com cdn.dsgovserprodesign.estaleiro.serpro.gov.br newassets.hcaptcha.com hcaptcha.com cdnjs.cloudflare.com vlibras.gov.br barra.brasil.gov.br serprobots.estaleiro.serpro.gov.br; img-src 'self' data: www.google-analytics.com newassets.hcaptcha.com hcaptcha.com www.gstatic.com vlibras.gov.br serprobots.estaleiro.serpro.gov.br maps.googleapis.com; font-src 'self' cdn.dsgovserprodesign.estaleiro.serpro.gov.br newassets.hcaptcha.com hcaptcha.com fonts.googleapis.com fonts.gstatic.com cdnjs.cloudflare.com barra.brasil.gov.br vlibras.gov.br; object-src 'none'; frame-src newassets.hcaptcha.com hcaptcha.com www.google.com serprobots.estaleiro.serpro.gov.br; upgrade-insecure-requests; block-all-mixed-content;
+date: Thu, 16 Oct 2025 12:04:45 GMT
+strict-transport-security: max-age=15768000
+ original-response-headers content-type: text/html;charset=UTF-8
+content-language: pt-
+content-security-policy: frame-ancestors 'none'; connect-src 'self' www.google-analytics.com newassets.hcaptcha.com hcaptcha.com serprobots.estaleiro.serpro.gov.br maps.googleapis.com; default-src 'self' https vlibras.gov.br dicionario2.vlibras.gov.br cdp.cloud.unity3d.com config.uca.cloud.unity3d.com traducao2.vlibras.gov.br newassets.hcaptcha.com hcaptcha.com www.google.com www.gstatic.com 'unsafe-inline' 'unsafe-eval' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' ssl.google-analytics.com blob: www.google-analytics.com www.googletagmanager.com newassets.hcaptcha.com hcaptcha.com js.hcaptcha.com www.google.com www.gstatic.com barra.brasil.gov.br vlibras.gov.br serprobots.estaleiro.serpro.gov.br maps.googleapis.com; style-src 'self' 'unsafe-inline' fonts.googleapis.com fonts.gstatic.com cdn.dsgovserprodesign.estaleiro.serpro.gov.br newassets.hcaptcha.com hcaptcha.com cdnjs.cloudflare.com vlibras.gov.br barra.brasil.gov.br serprobots.estaleiro.serpro.gov.br; img-src 'self' data: www.google-analytics.com newassets.hcaptcha.com hcaptcha.com www.gstatic.com vlibras.gov.br serprobots.estaleiro.serpro.gov.br maps.googleapis.com; font-src 'self' cdn.dsgovserprodesign.estaleiro.serpro.gov.br newassets.hcaptcha.com hcaptcha.com fonts.googleapis.com fonts.gstatic.com cdnjs.cloudflare.com barra.brasil.gov.br vlibras.gov.br; object-src 'none'; frame-src newassets.hcaptcha.com hcaptcha.com www.google.com serprobots.estaleiro.serpro.gov.br; upgrade-insecure-requests; block-all-mixed-content;
+date: Thu, 16 Oct 2025 12:04:45 GMT
+strict-transport-security: max-age=15768000
+Transfer-Encoding: chunked
+ ctid 1 uncompressed-len 0 net-response-time-onstart 31 net-response-time-onstop 49   Ñ

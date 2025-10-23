@@ -1,0 +1,12 @@
+# Arquivos de log e saídas
+*.log
+*.png
+
+# Arquivos de configuração local
+.env
+Dockerfile
+.dockerignore
+
+# Dependências e Git
+node_modules
+.git
